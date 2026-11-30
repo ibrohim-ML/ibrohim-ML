@@ -120,9 +120,7 @@ Fruit Ninja-style game — **slice fruit with your fingertip**, with procedurall
 ## 📫 Let's connect
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=2EA44F&center=true&vCenter=true&width=600&lines=Have+a+project+in+mind%3F+Let's+build+it+together!;Open+to+full-time+roles+and+freelance+work" alt="Contact typing" />
-  <br/><br/>
-  <a href="mailto:ibrohimdasturchi05@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-ibrohimdasturchi05%40gmail.com-36BCF7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+  <a href="mailto:ibrohimdasturchi05@gmail.com"><img src="https://img.shields.io/badge/Contact-ibrohimdasturchi05%40gmail.com-36BCF7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
 </p>
 
 <p align="center">

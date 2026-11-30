@@ -116,11 +116,18 @@ Fruit Ninja-style game — **slice fruit with your fingertip**, with procedurall
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-## Contact
+## Connect with me
 
-<p align="center">
-  <a href="mailto:ibrohimdasturchi05@gmail.com"><img src="https://img.shields.io/badge/Contact-ibrohimdasturchi05%40gmail.com-36BCF7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+<p align="left">
+  <a href="https://t.me/Data_Science05" target="_blank"><img align="center" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Ibrohimjon's Telegram" /></a>
+  <a href="https://www.instagram.com/hacker_200515/" target="_blank"><img align="center" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Ibrohimjon's Instagram" /></a>
+  <a href="https://www.kaggle.com/ibrohimdasturchi" target="_blank"><img align="center" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Ibrohimjon's Kaggle" /></a>
+  <a href="mailto:ibrohimdasturchi05@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Ibrohimjon's Gmail" /></a>
 </p>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="animated line" />
+</div>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,60:203a43,100:0f2027&height=140&section=footer&animation=twinkling" alt="footer" width="100%" />

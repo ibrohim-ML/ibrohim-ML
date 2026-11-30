@@ -112,14 +112,7 @@ Fruit Ninja-style game — **slice fruit with your fingertip**, with procedurall
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=ibrohim-ML&theme=tokyonight&hide_border=true&show_icons=true&border_radius=10" width="49%" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=ibrohim-ML&theme=tokyonight&hide_border=true&border_radius=10" width="49%" alt="GitHub streak" />
-</p>
-
-## 💡 Dev quote of the moment
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
+  <img src="https://streak-stats.demolab.com?user=ibrohim-ML&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />

@@ -62,12 +62,12 @@ class Ibrohimjon:
 
 > No mouse. No keyboard. Just a webcam and your hand. ✋
 
-| | Project | What it does |
-|:-:|---|---|
-| ♟️ | [**CV Chess**](https://github.com/ibrohim-ML/CV_Chess) | Full chess with a legal-move engine and checkmate detection — pinch to grab a piece, release to move |
-| ⛀ | [**CV Checkers**](https://github.com/ibrohim-ML/CV_Checkers) | Checkers with mandatory captures, multi-jumps and king promotion, played with hand gestures |
-| 🎯 | [**CV Gun Game**](https://github.com/ibrohim-ML/CV_GunGame) | Aim trainer — your index finger is the crosshair, flick it up to shoot |
-| 🥷 | [**Finger Ninja**](https://github.com/ibrohim-ML/Fruit_Ninja) | Fruit Ninja-style game — slice fruit with your fingertip, with procedural Web Audio sound |
+| Project | What it does |
+|---|---|
+| ♟️ [**CV Chess**](https://github.com/ibrohim-ML/CV_Chess) | Full chess with a legal-move engine and checkmate detection — pinch to grab a piece, release to move |
+| 🔴 [**CV Checkers**](https://github.com/ibrohim-ML/CV_Checkers) | Checkers with mandatory captures, multi-jumps and king promotion, played with hand gestures |
+| 🎯 [**CV Gun Game**](https://github.com/ibrohim-ML/CV_GunGame) | Aim trainer — your index finger is the crosshair, flick it up to shoot |
+| 🥷 [**Finger Ninja**](https://github.com/ibrohim-ML/Fruit_Ninja) | Fruit Ninja-style game — slice fruit with your fingertip, with procedural Web Audio sound |
 
 **Under the hood:** MediaPipe hand landmarks → screen-space mapping → adaptive smoothing for jitter → hysteresis-based pinch detection for stable gestures.
 
@@ -77,19 +77,6 @@ class Ibrohimjon:
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ibrohim-ML&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ibrohim-ML&theme=tokyo-night&hide_border=true&area=true&radius=10" alt="Contribution graph" width="100%" />
-</p>
-
-<!-- Snake animation (generated daily by .github/workflows/snake.yml) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/output/github-snake-dark.svg" alt="Snake eating my contributions" />
-  </picture>
 </p>
 
 ---

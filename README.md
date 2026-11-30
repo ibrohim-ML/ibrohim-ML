@@ -122,6 +122,7 @@ Fruit Ninja-style game — **slice fruit with your fingertip**, with procedurall
   <a href="https://t.me/Data_Science05" target="_blank"><img align="center" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Ibrohimjon's Telegram" /></a>
   <a href="https://www.instagram.com/hacker_200515/" target="_blank"><img align="center" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Ibrohimjon's Instagram" /></a>
   <a href="https://www.kaggle.com/ibrohimdasturchi" target="_blank"><img align="center" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Ibrohimjon's Kaggle" /></a>
+  <a href="https://huggingface.co/Ibrohimjon-ML" target="_blank"><img align="center" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Ibrohimjon's Hugging Face" /></a>
   <a href="mailto:ibrohimdasturchi05@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Ibrohimjon's Gmail" /></a>
 </p>
 

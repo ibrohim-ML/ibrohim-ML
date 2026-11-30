@@ -3,18 +3,17 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=700&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Ibrohimjon+%F0%9F%91%8B;AI+Engineer+%F0%9F%A4%96;I+teach+machines+to+see+%F0%9F%91%81%EF%B8%8F;Deep+Learning+%7C+PyTorch+%7C+TensorFlow;LLM+Apps+%7C+RAG+%7C+LangChain;Python+Backend+%7C+FastAPI+%7C+Django" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=AI+Engineer;Machine+Learning+%C2%B7+Deep+Learning;Computer+Vision+%C2%B7+OpenCV+%C2%B7+MediaPipe+%C2%B7+YOLO;LLM+Applications+%C2%B7+RAG+%C2%B7+LangChain;Python+Backend+%C2%B7+FastAPI+%C2%B7+Django" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="mailto:ibrohimdasturchi05@gmail.com"><img src="https://img.shields.io/badge/Email-ibrohimdasturchi05%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Open%20to-Jobs%20%26%20Freelance-2ea44f?style=for-the-badge" alt="Open to jobs and freelance" />
-  <img src="https://komarev.com/ghpvc/?username=ibrohim-ML&label=Profile%20views&color=36bcf7&style=for-the-badge" alt="Profile views" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="wave" /> About me
+## About me
 
 <table>
 <tr>
@@ -22,11 +21,11 @@
 
 I'm an **AI Engineer** with **2+ years** of hands-on experience turning machine learning models into real, usable products.
 
-🧠 &nbsp;Training and fine-tuning **deep learning** models<br/>
-👁️ &nbsp;Building **real-time computer vision** systems<br/>
-💬 &nbsp;Creating **LLM-powered apps** with RAG and LangChain<br/>
-⚡ &nbsp;Shipping AI as **APIs and Telegram bots**<br/>
-🤝 &nbsp;Open to **full-time roles** and **freelance projects**
+- Training and fine-tuning **deep learning** models
+- Building **real-time computer vision** systems
+- Creating **LLM-powered applications** with RAG and LangChain
+- Shipping AI as **APIs and Telegram bots**
+- Open to **full-time roles** and **freelance projects**
 
 </td>
 <td width="42%" align="center">
@@ -37,9 +36,9 @@ I'm an **AI Engineer** with **2+ years** of hands-on experience turning machine 
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-## 🛠️ Tech stack
+## Tech stack
 
-<h4 align="center">🤖 AI · ML · Computer Vision</h4>
+<h4 align="center">AI · ML · Computer Vision</h4>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv&theme=dark" alt="AI and ML stack" />
 </p>
@@ -54,7 +53,7 @@ I'm an **AI Engineer** with **2+ years** of hands-on experience turning machine 
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
 </p>
 
-<h4 align="center">⚙️ Backend · Databases · Tools</h4>
+<h4 align="center">Backend · Databases · Tools</h4>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=fastapi,django,flask,postgres,sqlite,docker,git,linux&theme=dark" alt="Backend stack" />
 </p>
@@ -64,15 +63,15 @@ I'm an **AI Engineer** with **2+ years** of hands-on experience turning machine 
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-## 🎮 Featured projects
+## Featured projects
 
-<p align="center"><b>Touchless games powered by real-time hand tracking — no mouse, no keyboard, just a webcam and your hand ✋</b></p>
+<p align="center"><b>Touchless games powered by real-time hand tracking — no mouse, no keyboard, just a webcam and your hand.</b></p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ♟️ [CV Chess](https://github.com/ibrohim-ML/CV_Chess)
+### [CV Chess](https://github.com/ibrohim-ML/CV_Chess)
 Full chess with a legal-move engine and checkmate detection. **Pinch** to grab a piece, **release** to move.
 
 `MediaPipe` `Canvas` `JavaScript`
@@ -80,7 +79,7 @@ Full chess with a legal-move engine and checkmate detection. **Pinch** to grab a
 </td>
 <td width="50%" valign="top">
 
-### 🔴 [CV Checkers](https://github.com/ibrohim-ML/CV_Checkers)
+### [CV Checkers](https://github.com/ibrohim-ML/CV_Checkers)
 Checkers with mandatory captures, multi-jumps and king promotion — played entirely with hand gestures.
 
 `MediaPipe` `Canvas` `JavaScript`
@@ -90,7 +89,7 @@ Checkers with mandatory captures, multi-jumps and king promotion — played enti
 <tr>
 <td width="50%" valign="top">
 
-### 🎯 [CV Gun Game](https://github.com/ibrohim-ML/CV_GunGame)
+### [CV Gun Game](https://github.com/ibrohim-ML/CV_GunGame)
 Aim trainer where your **index finger is the crosshair** — flick it up to shoot. Speed grows as you score.
 
 `MediaPipe` `Canvas` `JavaScript`
@@ -98,7 +97,7 @@ Aim trainer where your **index finger is the crosshair** — flick it up to shoo
 </td>
 <td width="50%" valign="top">
 
-### 🥷 [Finger Ninja](https://github.com/ibrohim-ML/Fruit_Ninja)
+### [Finger Ninja](https://github.com/ibrohim-ML/Fruit_Ninja)
 Fruit Ninja-style game — **slice fruit with your fingertip**, with procedurally generated sound.
 
 `MediaPipe` `Canvas` `Web Audio API`
@@ -109,7 +108,7 @@ Fruit Ninja-style game — **slice fruit with your fingertip**, with procedurall
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-## 📊 GitHub stats
+## GitHub stats
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ibrohim-ML&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
@@ -117,7 +116,7 @@ Fruit Ninja-style game — **slice fruit with your fingertip**, with procedurall
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-## 📫 Let's connect
+## Contact
 
 <p align="center">
   <a href="mailto:ibrohimdasturchi05@gmail.com"><img src="https://img.shields.io/badge/Contact-ibrohimdasturchi05%40gmail.com-36BCF7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>

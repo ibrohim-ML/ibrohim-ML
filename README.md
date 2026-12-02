@@ -9,6 +9,18 @@
 <img src="https://img.shields.io/badge/Open%20to-Jobs%20%26%20Freelance-24292F?style=flat-square" alt="Open to jobs and freelance" />
 </p>
 
+<p align="center">
+<a href="https://ibrohim-ml.github.io/CV_Chess/"><img src="assets/cv-chess-banner.svg" width="100%" alt="CV Chess — play chess with your hand. Click to play it live in your browser." /></a>
+</p>
+
+<p align="center">
+<a href="https://ibrohim-ml.github.io/CV_Chess/"><img src="https://img.shields.io/badge/%E2%96%B6%20%20Play%20CV%20Chess%20now-2EA043?style=for-the-badge" alt="Play CV Chess now" /></a>
+&nbsp;
+<a href="https://github.com/ibrohim-ML/CV_Chess"><img src="https://img.shields.io/badge/Source%20code-30363D?style=for-the-badge&logo=github&logoColor=white" alt="CV Chess source code" /></a>
+<br>
+<sub>Runs entirely in the browser — open it in Chrome and allow the camera. Nothing to install.</sub>
+</p>
+
 ---
 
 ### About me
@@ -41,22 +53,9 @@ I'm an **AI Engineer** with **2+ years** of hands-on experience turning machine 
 
 *Touchless games powered by real-time hand tracking — no mouse, no keyboard, just a webcam and your hand.*
 
-#### ♟ [CV Chess](https://github.com/ibrohim-ML/CV_Chess)
-
-Full chess with a legal-move engine and checkmate detection. **Pinch** to grab a piece, **release** to move.
-
-<a href="https://ibrohim-ml.github.io/CV_Chess/"><img src="https://img.shields.io/badge/%E2%96%B6%20Play%20in%20browser-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Play CV Chess in your browser" /></a>
-&nbsp;
-<a href="https://github.com/ibrohim-ML/CV_Chess"><img src="https://img.shields.io/badge/Source%20code-FFFFFF?style=for-the-badge&logo=github&logoColor=24292F&labelColor=FFFFFF" alt="CV Chess source code" /></a>
-
-<sub>Runs entirely in the browser — just allow camera access. Nothing to install.</sub>
-
-`MediaPipe` `Canvas` `JavaScript`
-
-<br>
-
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**♟ CV Chess**](https://github.com/ibrohim-ML/CV_Chess) | Full chess with a legal-move engine, Stockfish 19 and online play with a friend. **Pinch** to grab a piece, **release** to move. **[▶ Play in browser](https://ibrohim-ml.github.io/CV_Chess/)** | `MediaPipe` `Canvas` `JavaScript` |
 | [**CV Checkers**](https://github.com/ibrohim-ML/CV_Checkers) | Checkers with mandatory captures, multi-jumps and king promotion — played entirely with hand gestures. | `MediaPipe` `Canvas` `JavaScript` |
 | [**CV Gun Game**](https://github.com/ibrohim-ML/CV_GunGame) | Aim trainer where your index finger is the crosshair — flick it up to shoot. Speed grows as you score. | `MediaPipe` `Canvas` `JavaScript` |
 | [**Finger Ninja**](https://github.com/ibrohim-ML/Fruit_Ninja) | Fruit Ninja-style game — slice fruit with your fingertip, with procedurally generated sound. | `MediaPipe` `Canvas` `Web Audio API` |

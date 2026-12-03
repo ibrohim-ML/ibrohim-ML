@@ -86,7 +86,7 @@ I'm an **AI Engineer** with **2+ years** of hands-on experience turning machine 
 ### Connect with me
 
 [Telegram](https://t.me/Data_Science05) &nbsp;·&nbsp;
-[Instagram](https://www.instagram.com/hacker_200515/) &nbsp;·&nbsp;
+[Instagram](https://www.instagram.com/ibrohimjon.404/) &nbsp;·&nbsp;
 [Kaggle](https://www.kaggle.com/ibrohimdasturchi) &nbsp;·&nbsp;
 [Hugging Face](https://huggingface.co/Ibrohimjon-ML) &nbsp;·&nbsp;
 [Email](mailto:ibrohimdasturchi05@gmail.com)

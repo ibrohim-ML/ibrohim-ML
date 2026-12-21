@@ -77,8 +77,42 @@ I'm an **AI Engineer** with **2+ years** of hands-on experience turning machine 
 ### GitHub stats
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=ibrohim-ML&hide_border=true&background=0D1117&stroke=30363D&ring=C9D1D9&fire=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E#gh-dark-mode-only" alt="GitHub streak" />
-<img src="https://streak-stats.demolab.com?user=ibrohim-ML&hide_border=true&background=FFFFFF&stroke=D0D7DE&ring=24292F&fire=24292F&currStreakNum=24292F&sideNums=24292F&currStreakLabel=24292F&sideLabels=57606A&dates=57606A#gh-light-mode-only" alt="GitHub streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/main/assets/stats/streak-dark.svg">
+    <img alt="GitHub seriyalari" src="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/main/assets/stats/streak-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/main/assets/stats/overview-dark.svg">
+    <img alt="Umumiy ko‘rsatkichlar" src="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/main/assets/stats/overview-light.svg" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/main/assets/stats/languages-dark.svg">
+    <img alt="Ko‘p ishlatilgan tillar" src="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/main/assets/stats/languages-light.svg" width="49%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/main/assets/stats/activity-dark.svg">
+    <img alt="So‘nggi 30 kunlik faollik" src="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/main/assets/stats/activity-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/main/assets/stats/ml-dark.svg">
+    <img alt="ML profillar" src="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/main/assets/stats/ml-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/main/assets/stats/snake-dark.svg">
+    <img alt="Contribution ilon animatsiyasi" src="https://raw.githubusercontent.com/ibrohim-ML/ibrohim-ML/main/assets/stats/snake-light.svg" width="100%">
+  </picture>
 </p>
 
 ---

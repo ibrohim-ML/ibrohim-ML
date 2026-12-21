@@ -1,0 +1,53 @@
+name: GitHub statistikasi
+
+on:
+  schedule:
+    - cron: "17 0 * * *" # har kuni 05:17 (Toshkent vaqti)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/stats_cards.py"
+      - ".github/workflows/stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: O'zbekcha kartalarni yasash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+          HF_USER: Ibrohimjon-ML
+          KAGGLE_USER: ibrohimdasturchi
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: python scripts/stats_cards.py
+
+      - name: Contribution ilon animatsiyasi
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/stats/snake-light.svg
+            assets/stats/snake-dark.svg?palette=github-dark
+
+      - name: O'zgarishlarni saqlash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats
+          git diff --cached --quiet || git commit -m "Statistika kartalarini yangilash"
+          git push
